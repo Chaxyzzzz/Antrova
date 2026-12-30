@@ -1,0 +1,22 @@
+{
+  "name": "ANTROVA",
+  "short_name": "ANTROVA",
+  "description": "Pusat informasi, panduan pengguna, dan pilihan perangkat aplikasi Posyandu ANTROVA.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#4A74A7",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "./assets/images/antrova-symbol.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/images/antrova-symbol-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

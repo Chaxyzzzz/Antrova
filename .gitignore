@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+
+# Local environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Local databases, backups & sensitive child data
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.antrova.json
+*.antrova.enc
+backups/
+
+# Test & coverage artifacts
+coverage/
+playwright-report/
+test-results/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

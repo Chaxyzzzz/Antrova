@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#4A74A7" />
+    <title>Panduan Pengguna | ANTROVA</title>
+    <meta name="description" content="Panduan singkat dan mudah dipahami untuk memulai ANTROVA, memasang di HP Android, menggunakan sesuai peran, dan mengatasi kendala umum." />
+    <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/plus-jakarta-sans-latin.woff2" crossorigin />
+    <link rel="icon" href="../favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="../site.webmanifest" />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-link" href="../index.html" aria-label="ANTROVA, kembali ke Beranda">
+          <img src="../assets/images/antrova-symbol.png" alt="" aria-hidden="true" width="34" height="34" class="brand-symbol" />
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 698 104" fill="none" aria-hidden="true" focusable="false" class="brand-wordmark"><g fill="currentColor" fill-rule="evenodd" transform="translate(0,2)"><path d="M0 100 L42 0 H58 L100 100 H80.6 L50 23.2 L19.4 100 Z"/><path d="M33.8 60.4 H38.8 L48.6 77.2 H27.2 Z"/><path d="M66.2 60.4 H61.2 L51.4 77.2 H72.8 Z"/><path d="M115 100 V0 H133.5 L181.6 71.2 V0 H200.1 V100 H182.6 L133.5 27.6 V100 Z"/><path d="M215 0 H294.8 V16.5 H264.2 V100 H245.6 V16.5 H215 Z"/><path d="M310 100 V0 H354.5 C378.2 0 389.8 11.6 389.8 31.2 C389.8 47.6 379.8 58.9 362.8 61.6 L391.5 100 H370.3 L344.2 62.5 H328.4 V100 Z M328.4 16.4 V46.4 H353.2 C365.4 46.4 371.2 41.2 371.2 31.4 C371.2 21.6 365.4 16.4 353.2 16.4 Z"/><path d="M453.6 -1 C483.2 -1 503.6 20.6 503.6 50 C503.6 79.4 483.2 101 453.6 101 C424.0 101 403.6 79.4 403.6 50 C403.6 20.6 424.0 -1 453.6 -1 Z M453.6 15.6 C434.2 15.6 422.2 29.8 422.2 50 C422.2 70.2 434.2 84.4 453.6 84.4 C473.0 84.4 485.0 70.2 485.0 50 C485.0 29.8 473.0 15.6 453.6 15.6 Z"/><path d="M509.2 0 H528.8 L556.5 74.2 L584.2 0 H603.8 L564.8 100 H548.2 Z"/><path d="M598 100 L640 0 H656 L698 100 H678.6 L648 23.2 L617.4 100 Z"/><path d="M631.8 60.4 H636.8 L646.6 77.2 H625.2 Z"/><path d="M664.2 60.4 H659.2 L649.4 77.2 H670.8 Z"/></g></svg>
+          <span class="sr-only">ANTROVA</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <div class="nav-rail" data-nav-rail>
+            <span class="nav-indicator" data-nav-indicator aria-hidden="true"></span>
+            <a class="nav-link" href="../index.html">Beranda</a>
+            <a class="nav-link" href="../features/index.html">Fitur</a>
+            <a class="nav-link" href="../index.html#urutan-kerja">Alur</a>
+            <a class="nav-link" href="../index.html#peran-petugas">Peran</a>
+            <a class="nav-link" href="../guides/index.html" aria-current="page">Panduan</a>
+            <a class="nav-link" href="../privacy/index.html">Keamanan</a>
+            <a class="nav-link" href="../changelog/index.html">Pembaruan</a>
+          </div>
+          <a class="nav-cta" href="../downloads/index.html">Unduh</a>
+        </nav>
+
+        <button type="button" class="mobile-menu-btn" data-menu-open aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="menu-seluler">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-nav-backdrop" data-mobile-backdrop></div>
+    <aside id="menu-seluler" class="mobile-nav-drawer" data-mobile-drawer aria-label="Menu navigasi seluler" aria-hidden="true">
+      <div class="mobile-nav-head">
+        <a class="brand-link" href="../index.html" aria-label="ANTROVA, kembali ke Beranda">
+          <img src="../assets/images/antrova-symbol.png" alt="" aria-hidden="true" width="32" height="32" class="brand-symbol" />
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 698 104" fill="none" aria-hidden="true" focusable="false" class="brand-wordmark"><g fill="currentColor" fill-rule="evenodd" transform="translate(0,2)"><path d="M0 100 L42 0 H58 L100 100 H80.6 L50 23.2 L19.4 100 Z"/><path d="M33.8 60.4 H38.8 L48.6 77.2 H27.2 Z"/><path d="M66.2 60.4 H61.2 L51.4 77.2 H72.8 Z"/><path d="M115 100 V0 H133.5 L181.6 71.2 V0 H200.1 V100 H182.6 L133.5 27.6 V100 Z"/><path d="M215 0 H294.8 V16.5 H264.2 V100 H245.6 V16.5 H215 Z"/><path d="M310 100 V0 H354.5 C378.2 0 389.8 11.6 389.8 31.2 C389.8 47.6 379.8 58.9 362.8 61.6 L391.5 100 H370.3 L344.2 62.5 H328.4 V100 Z M328.4 16.4 V46.4 H353.2 C365.4 46.4 371.2 41.2 371.2 31.4 C371.2 21.6 365.4 16.4 353.2 16.4 Z"/><path d="M453.6 -1 C483.2 -1 503.6 20.6 503.6 50 C503.6 79.4 483.2 101 453.6 101 C424.0 101 403.6 79.4 403.6 50 C403.6 20.6 424.0 -1 453.6 -1 Z M453.6 15.6 C434.2 15.6 422.2 29.8 422.2 50 C422.2 70.2 434.2 84.4 453.6 84.4 C473.0 84.4 485.0 70.2 485.0 50 C485.0 29.8 473.0 15.6 453.6 15.6 Z"/><path d="M509.2 0 H528.8 L556.5 74.2 L584.2 0 H603.8 L564.8 100 H548.2 Z"/><path d="M598 100 L640 0 H656 L698 100 H678.6 L648 23.2 L617.4 100 Z"/><path d="M631.8 60.4 H636.8 L646.6 77.2 H625.2 Z"/><path d="M664.2 60.4 H659.2 L649.4 77.2 H670.8 Z"/></g></svg>
+        </a>
+        <button type="button" class="mobile-nav-close" data-menu-close aria-label="Tutup menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-list" aria-label="Daftar halaman">
+        <a class="mobile-nav-link" href="../index.html">Beranda</a>
+        <a class="mobile-nav-link" href="../downloads/index.html">Unduh ANTROVA</a>
+        <a class="mobile-nav-link" href="../about/index.html">Mengenal ANTROVA</a>
+        <a class="mobile-nav-link" href="../features/index.html">Fitur Layanan</a>
+        <a class="mobile-nav-link" href="../index.html#urutan-kerja">Urutan Kerja</a>
+        <a class="mobile-nav-link" href="../index.html#peran-petugas">Peran Petugas</a>
+        <a class="mobile-nav-link" href="../guides/index.html" aria-current="page">Panduan Pengguna</a>
+        <a class="mobile-nav-link" href="../guides/backup-pertukaran.html">Cadangan dan Pindah Data</a>
+        <a class="mobile-nav-link" href="../privacy/index.html">Keamanan dan Privasi</a>
+        <a class="mobile-nav-link" href="../compatibility/index.html">Dukungan Perangkat</a>
+        <a class="mobile-nav-link" href="../changelog/index.html">Pembaruan</a>
+      </nav>
+    </aside>
+
+    <main id="konten-utama">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Beranda</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">Panduan Pengguna</span>
+          </nav>
+          <h1 class="page-hero-title">Panduan singkat penggunaan ANTROVA.</h1>
+          <p class="page-hero-lead">
+            Ikuti langkah ringkas di bawah sesuai kebutuhan Anda. Untuk mencadangkan atau memindahkan
+            data ke perangkat lain, buka
+            <a href="./backup-pertukaran.html">Panduan Cadangan dan Pindah Data</a>.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="section-title">Langkah cepat memulai.</h2>
+            <p class="section-lead">
+              Tiga panduan dasar untuk mulai membuka aplikasi, memasang di HP Android, atau
+              memakainya di komputer Windows.
+            </p>
+          </div>
+
+          <div class="guide-grid reveal">
+            <article class="guide-col">
+              <h2>Memulai ANTROVA</h2>
+              <p class="guide-col-desc">Masuk dengan akun pribadi Anda sebelum mencatat kegiatan Posyandu.</p>
+              <ol class="step-list">
+                <li>Buka ANTROVA pada perangkat Anda.</li>
+                <li>Masukkan nama pengguna dan PIN pribadi.</li>
+                <li>Pilih Posyandu aktif di bagian atas layar.</li>
+                <li>Pilih menu sesuai pekerjaan dan mulai mencatat.</li>
+              </ol>
+              <p class="guide-note">
+                Jika lupa PIN, hubungi Admin Lokal pada perangkat tersebut untuk mengatur ulang PIN
+                Anda.
+              </p>
+            </article>
+
+            <article class="guide-col">
+              <h2>Memasang di HP Android</h2>
+              <p class="guide-col-desc">Pasang langsung lewat browser HP Android (Android 11 atau lebih baru) tanpa file APK.</p>
+              <ol class="step-list">
+                <li>Buka alamat aplikasi ANTROVA lewat browser Chrome saat terhubung internet.</li>
+                <li>Tunggu halaman selesai dimuat sampai penuh.</li>
+                <li>Buka menu titik tiga browser lalu pilih Tambahkan ke layar utama atau Instal aplikasi.</li>
+                <li>Buka ikon ANTROVA dari layar utama. Selanjutnya aplikasi dapat dipakai tanpa internet.</li>
+              </ol>
+              <p class="guide-note">
+                Jika pilihan pemasangan tidak muncul, perbarui browser Chrome atau pastikan alamat
+                aplikasi sudah dibuka secara penuh.
+              </p>
+            </article>
+
+            <article class="guide-col">
+              <h2>Memakai di Komputer Windows</h2>
+              <p class="guide-col-desc">Paket pemasangan khusus Windows sedang disiapkan; sementara ini gunakan melalui browser komputer.</p>
+              <ol class="step-list">
+                <li>Buka alamat aplikasi ANTROVA melalui browser Chrome atau Edge di komputer Windows.</li>
+                <li>Tunggu halaman dimuat penuh agar dapat digunakan tanpa koneksi internet.</li>
+                <li>Masuk menggunakan akun dan PIN masing-masing petugas.</li>
+                <li>Kunci sesi di menu Profil Saya setiap selesai bergantian memakai komputer.</li>
+              </ol>
+              <p class="guide-note">
+                Jangan menghapus data situs browser sebelum Admin Lokal membuat cadangan data.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="section-title">Panduan singkat sesuai peran.</h2>
+            <p class="section-lead">
+              Pilih peran Anda untuk melihat tugas harian, langkah singkat, dan cara mengatasi
+              kendala yang sering ditemui.
+            </p>
+          </div>
+
+          <div class="reveal" data-tabs>
+            <div class="tab-bar" role="tablist" aria-label="Panduan berdasarkan peran">
+              <button class="tab-btn" role="tab" id="gtab-kader" aria-controls="gpanel-kader" aria-selected="true" data-hash="kader-posyandu">Kader Posyandu</button>
+              <button class="tab-btn" role="tab" id="gtab-bidan" aria-controls="gpanel-bidan" aria-selected="false" data-hash="bidan-desa">Bidan Desa</button>
+              <button class="tab-btn" role="tab" id="gtab-nakes" aria-controls="gpanel-nakes" aria-selected="false" data-hash="tenaga-kesehatan">Tenaga Kesehatan</button>
+              <button class="tab-btn" role="tab" id="gtab-pengawas" aria-controls="gpanel-pengawas" aria-selected="false" data-hash="pengawas">Pengawas</button>
+              <button class="tab-btn" role="tab" id="gtab-admin" aria-controls="gpanel-admin" aria-selected="false" data-hash="admin-lokal">Admin Lokal</button>
+            </div>
+
+            <div class="tab-panel is-active doc-article prose" role="tabpanel" id="gpanel-kader" aria-labelledby="gtab-kader">
+              <h2>Kader Posyandu</h2>
+              <p>Tugas utama: mencatat pendaftaran balita, kegiatan harian Posyandu, penimbangan rutin, layanan, edukasi, dan draf rujukan.</p>
+              <h3>Langkah harian</h3>
+              <ol class="step-list">
+                <li>Masuk dengan akun Kader lalu pilih Posyandu yang sedang melayani.</li>
+                <li>Buka Operasional Posyandu untuk menyiapkan jadwal, kehadiran, dan antrean.</li>
+                <li>Daftarkan balita baru di Daftar Balita bila belum tercatat.</li>
+                <li>Catat berat, tinggi atau panjang badan, dan posisi ukur di menu Pemeriksaan, lalu periksa ringkasan sebelum menyimpan.</li>
+                <li>Catat pemantauan kesehatan, pelayanan, edukasi, atau draf rujukan bila diperlukan.</li>
+                <li>Buka Profil Saya lalu pilih Kunci Sesi setelah selesai bertugas.</li>
+              </ol>
+              <h3>Jika mengalami kendala</h3>
+              <ul>
+                <li>Posyandu tidak muncul di daftar: minta Admin Lokal menambahkan Posyandu tersebut ke akun Anda.</li>
+                <li>Tombol batal pemeriksaan, arsip, atau ekspor laporan tidak tersedia: tindakan tersebut memang khusus Bidan Desa atau Tenaga Kesehatan.</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel doc-article prose" role="tabpanel" id="gpanel-bidan" aria-labelledby="gtab-bidan" hidden>
+              <h2>Bidan Desa</h2>
+              <p>Tugas utama: menjalankan seluruh pelayanan balita, memeriksa kewajaran hasil ukur, menerbitkan dan menutup rujukan, mengekspor laporan, serta mengirim atau menerima data Posyandu binaan.</p>
+              <h3>Langkah harian</h3>
+              <ol class="step-list">
+                <li>Masuk dengan akun Bidan Desa dan pilih Posyandu binaan yang sedang ditangani.</li>
+                <li>Periksa data balita, kelengkapan pemeriksaan bulanan, serta peringatan angka tidak wajar sebelum menyimpan atau membatalkan catatan keliru.</li>
+                <li>Tinjau draf rujukan dari Kader di menu Rujukan dan Tindak Lanjut, terbitkan rujukan, lalu catat hasil setelah anak kembali.</li>
+                <li>Buka Laporan Posyandu untuk melihat rekap dan menyimpan berkas Excel, CSV, PDF, atau cetak.</li>
+                <li>Gunakan Cadangan dan Tukar Data untuk mengirim atau menerima catatan khusus Posyandu binaan.</li>
+              </ol>
+              <h3>Jika mengalami kendala</h3>
+              <ul>
+                <li>Menu cadangan penuh perangkat atau pengaturan pengguna tidak muncul: menu tersebut khusus Admin Lokal.</li>
+                <li>Berkas kiriman dari perangkat lain gagal diterima: pastikan Posyandu tujuan sudah ditugaskan pada akun Anda dan kata sandi berkas sesuai.</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel doc-article prose" role="tabpanel" id="gpanel-nakes" aria-labelledby="gtab-nakes" hidden>
+              <h2>Tenaga Kesehatan</h2>
+              <p>Tugas utama: mencatat dan meninjau pemeriksaan pertumbuhan, pemantauan kesehatan, pelayanan, rujukan, laporan, serta mengirim salinan data Posyandu.</p>
+              <h3>Langkah harian</h3>
+              <ol class="step-list">
+                <li>Masuk dengan akun Tenaga Kesehatan dan pilih Posyandu aktif.</li>
+                <li>Kelola data balita, pemeriksaan pertumbuhan, pemantauan kesehatan, dan pelayanan sesuai kebutuhan.</li>
+                <li>Tinjau, terbitkan, dan catat hasil rujukan di menu Rujukan dan Tindak Lanjut.</li>
+                <li>Buka Laporan Posyandu untuk meninjau dan mengekspor laporan, atau kirim salinan data Posyandu bila dibutuhkan.</li>
+              </ol>
+              <h3>Jika mengalami kendala</h3>
+              <ul>
+                <li>Jadwal kegiatan, kunjungan rumah, atau edukasi tidak bisa diubah: peran Tenaga Kesehatan memang hanya melihat pada bagian tersebut.</li>
+                <li>Perlu menerima impor data atau membuat cadangan penuh: koordinasikan dengan Bidan Desa atau Admin Lokal.</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel doc-article prose" role="tabpanel" id="gpanel-pengawas" aria-labelledby="gtab-pengawas" hidden>
+              <h2>Pengawas</h2>
+              <p>Tugas utama: memantau pelayanan, kelengkapan data, dan laporan pada Posyandu di wilayah pengawasan tanpa mengubah catatan harian.</p>
+              <h3>Langkah pemantauan</h3>
+              <ol class="step-list">
+                <li>Masuk dengan akun Pengawas lalu gunakan Ganti Posyandu untuk berpindah antar-Posyandu yang diawasi.</li>
+                <li>Pantau ringkasan balita dan pemeriksaan terbaru pada Beranda.</li>
+                <li>Tinjau data anak, grafik pertumbuhan, kegiatan, kesehatan, pelayanan, edukasi, dan rujukan.</li>
+                <li>Buka Laporan Posyandu untuk meninjau rekap dan mengekspor berkas Excel, CSV, PDF, atau cetak.</li>
+                <li>Kunci sesi melalui Profil Saya sebelum meninggalkan perangkat bersama.</li>
+              </ol>
+              <h3>Jika mengalami kendala</h3>
+              <ul>
+                <li>Posyandu tertentu belum terlihat: minta Admin Lokal menetapkan penugasan Posyandu tersebut pada akun Pengawas Anda.</li>
+                <li>Tidak ada tombol tambah atau ubah: akun Pengawas memang bersifat baca saja agar pengawasan tetap objektif.</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel doc-article prose" role="tabpanel" id="gpanel-admin" aria-labelledby="gtab-admin" hidden>
+              <h2>Admin Lokal</h2>
+              <p>Tugas utama: menyiapkan profil Posyandu, membuat akun petugas, mengatur penugasan Posyandu, memberi label perangkat, serta menjaga cadangan penuh data.</p>
+              <h3>Langkah penyiapan dan pemeliharaan</h3>
+              <ol class="step-list">
+                <li>Saat perangkat baru pertama kali dipakai, lengkapi formulir awal Admin Lokal dengan nama lengkap, nama pengguna, dan PIN pribadi.</li>
+                <li>Tambahkan profil setiap Posyandu yang dilayani melalui menu Posyandu.</li>
+                <li>Buat akun petugas di menu Pengguna Lokal dan centang Posyandu yang menjadi tugas masing-masing.</li>
+                <li>Buat cadangan penuh secara rutin melalui Cadangan dan Tukar Data, lalu simpan salinannya di flashdisk atau media terpisah.</li>
+                <li>Nonaktifkan akun petugas yang sudah tidak bertugas agar keamanan perangkat tetap terjaga.</li>
+              </ol>
+              <h3>Jika mengalami kendala</h3>
+              <ul>
+                <li>Menu balita dan laporan kesehatan tidak muncul di akun Admin Lokal: pemisahan ini disengaja demi menjaga privasi data kesehatan anak.</li>
+                <li>Tidak bisa menambah akun baru: periksa batas kapasitas peran (75 Kader, 75 Bidan Desa, 75 Tenaga Kesehatan, 2 Pengawas, dan 2 Admin Lokal, termasuk akun nonaktif).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container-narrow">
+          <div class="section-head reveal">
+            <h2 class="section-title">Pertanyaan yang sering ditemui.</h2>
+          </div>
+
+          <div class="accordion reveal">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" id="faq-btn-1" aria-expanded="false" aria-controls="faq-panel-1">
+                <span>Bagaimana jika saya lupa PIN masuk?</span>
+                {CHEVRON_SVG}
+              </button>
+              <div class="accordion-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                <div class="accordion-clip">
+                  <div class="accordion-inner">
+                    ANTROVA bekerja langsung di perangkat tanpa layanan email. Jika petugas lupa
+                    PIN, minta Admin Lokal mengatur ulang PIN melalui menu Pengguna Lokal. Untuk
+                    Admin Lokal, simpan catatan PIN di tempat aman atau siapkan akun Admin Lokal
+                    kedua.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>Mengapa catatan baru belum muncul di HP atau laptop petugas lain?</span>
+                {CHEVRON_SVG}
+              </button>
+              <div class="accordion-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+                <div class="accordion-clip">
+                  <div class="accordion-inner">
+                    ANTROVA tidak mengirim data secara otomatis lewat internet. Setiap perangkat
+                    menyimpan catatannya sendiri. Untuk memindahkan data antarperangkat, gunakan
+                    menu Cadangan dan Tukar Data. Lihat
+                    <a href="./backup-pertukaran.html">Panduan Cadangan dan Pindah Data</a>.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>Apa yang harus dilakukan jika tampilan belum berubah setelah ada pembaruan?</span>
+                {CHEVRON_SVG}
+              </button>
+              <div class="accordion-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+                <div class="accordion-clip">
+                  <div class="accordion-inner">
+                    Hubungkan perangkat ke internet sebentar, tutup semua halaman ANTROVA, lalu buka
+                    kembali dan muat ulang. Jangan menghapus data situs browser sebelum Anda
+                    memiliki cadangan data terbaru.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>Mengapa berkas data dari browser ditolak saat dibuka di aplikasi komputer Windows?</span>
+                {CHEVRON_SVG}
+              </button>
+              <div class="accordion-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+                <div class="accordion-clip">
+                  <div class="accordion-inner">
+                    Jika berkas berisi catatan modul lanjutan seperti pemantauan kesehatan,
+                    intervensi, edukasi, atau rujukan, aplikasi Windows yang cakupan awalnya masih
+                    dasar akan menolak berkas tersebut agar tidak ada catatan yang hilang. Pulihkan
+                    berkas itu melalui ANTROVA di browser komputer atau HP Android.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand-link" href="../index.html" aria-label="ANTROVA, kembali ke Beranda">
+              <img src="../assets/images/antrova-symbol.png" alt="" aria-hidden="true" width="32" height="32" class="brand-symbol" />
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 698 104" fill="none" aria-hidden="true" focusable="false" class="brand-wordmark"><g fill="currentColor" fill-rule="evenodd" transform="translate(0,2)"><path d="M0 100 L42 0 H58 L100 100 H80.6 L50 23.2 L19.4 100 Z"/><path d="M33.8 60.4 H38.8 L48.6 77.2 H27.2 Z"/><path d="M66.2 60.4 H61.2 L51.4 77.2 H72.8 Z"/><path d="M115 100 V0 H133.5 L181.6 71.2 V0 H200.1 V100 H182.6 L133.5 27.6 V100 Z"/><path d="M215 0 H294.8 V16.5 H264.2 V100 H245.6 V16.5 H215 Z"/><path d="M310 100 V0 H354.5 C378.2 0 389.8 11.6 389.8 31.2 C389.8 47.6 379.8 58.9 362.8 61.6 L391.5 100 H370.3 L344.2 62.5 H328.4 V100 Z M328.4 16.4 V46.4 H353.2 C365.4 46.4 371.2 41.2 371.2 31.4 C371.2 21.6 365.4 16.4 353.2 16.4 Z"/><path d="M453.6 -1 C483.2 -1 503.6 20.6 503.6 50 C503.6 79.4 483.2 101 453.6 101 C424.0 101 403.6 79.4 403.6 50 C403.6 20.6 424.0 -1 453.6 -1 Z M453.6 15.6 C434.2 15.6 422.2 29.8 422.2 50 C422.2 70.2 434.2 84.4 453.6 84.4 C473.0 84.4 485.0 70.2 485.0 50 C485.0 29.8 473.0 15.6 453.6 15.6 Z"/><path d="M509.2 0 H528.8 L556.5 74.2 L584.2 0 H603.8 L564.8 100 H548.2 Z"/><path d="M598 100 L640 0 H656 L698 100 H678.6 L648 23.2 L617.4 100 Z"/><path d="M631.8 60.4 H636.8 L646.6 77.2 H625.2 Z"/><path d="M664.2 60.4 H659.2 L649.4 77.2 H670.8 Z"/></g></svg>
+            </a>
+            <p class="footer-desc">
+              Aplikasi pencatatan pelayanan Posyandu dan pemantauan pertumbuhan anak yang bekerja
+              langsung di perangkat tanpa perlu koneksi internet.
+            </p>
+          </div>
+          <div>
+            <h2 class="footer-heading">Aplikasi</h2>
+            <ul class="footer-links">
+              <li><a href="../downloads/index.html">Unduh ANTROVA</a></li>
+              <li><a href="../about/index.html">Mengenal ANTROVA</a></li>
+              <li><a href="../features/index.html">Fitur Layanan</a></li>
+              <li><a href="../index.html#peran-petugas">Peran Petugas</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Panduan</h2>
+            <ul class="footer-links">
+              <li><a href="../guides/index.html">Panduan Pengguna</a></li>
+              <li><a href="../guides/backup-pertukaran.html">Cadangan dan Pindah Data</a></li>
+              <li><a href="../compatibility/index.html">Dukungan Perangkat</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-heading">Keamanan dan Info</h2>
+            <ul class="footer-links">
+              <li><a href="../privacy/index.html">Keamanan dan Privasi</a></li>
+              <li><a href="../changelog/index.html">Pembaruan</a></li>
+              <li><a href="../about/index.html#batasan">Batasan Penggunaan</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>ANTROVA, pusat informasi dan panduan penggunaan.</span>
+          <span>Alat bantu pencatatan dan skrining pertumbuhan, bukan diagnosis medis.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>
