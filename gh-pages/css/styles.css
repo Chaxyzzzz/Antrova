@@ -715,6 +715,27 @@ html:not(.js-enabled) .page-home .site-header:not(.is-scrolled) .nav-link[aria-c
   transform: translateY(-2px);
 }
 
+.btn-pending,
+.btn:disabled {
+  background: var(--brand-soft);
+  color: #445870;
+  border-color: var(--brand-line);
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+.btn-pending:hover,
+.btn-pending:active,
+.btn:disabled:hover,
+.btn:disabled:active {
+  background: var(--brand-soft);
+  color: #445870;
+  border-color: var(--brand-line);
+  box-shadow: none;
+  transform: none;
+}
+
 .btn-full {
   width: 100%;
 }
@@ -1619,6 +1640,16 @@ html:not(.js-enabled) .page-home .site-header:not(.is-scrolled) .nav-link[aria-c
 
 .download-status-note.pending {
   color: var(--warn);
+}
+
+.download-subtitle + .download-status-note.pending {
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.download-subtitle + .download-status-note.pending + .download-action {
+  margin-top: 0;
+  padding-top: 16px;
 }
 
 .download-action {
