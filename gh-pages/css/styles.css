@@ -1642,12 +1642,12 @@ html:not(.js-enabled) .page-home .site-header:not(.is-scrolled) .nav-link[aria-c
   color: var(--warn);
 }
 
-.download-subtitle + .download-status-note.pending {
+.download-subtitle + .download-status-note {
   margin-top: auto;
   padding-top: 18px;
 }
 
-.download-subtitle + .download-status-note.pending + .download-action {
+.download-subtitle + .download-status-note + .download-action {
   margin-top: 0;
   padding-top: 16px;
 }
