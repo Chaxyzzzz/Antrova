@@ -12,7 +12,6 @@ Website resmi ANTROVA memuat ringkasan fitur, alur kerja, pembagian peran petuga
 
 - **Windows:** aplikasi komputer dan laptop.
 - **Android 11+:** penggunaan pada perangkat Android.
-- **HarmonyOS:** penggunaan pada perangkat HarmonyOS.
 
 Paket aplikasi belum tersedia untuk diunduh secara langsung pada repository ini. Informasi ketersediaan dan panduan perangkat diperbarui melalui website resmi ANTROVA.
 

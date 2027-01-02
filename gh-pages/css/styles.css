@@ -1527,16 +1527,16 @@ html:not(.js-enabled) .page-home .site-header:not(.is-scrolled) .nav-link[aria-c
   margin-top: 20px;
 }
 
-/* === Download Center (3 Platforms) === */
+/* === Download Center (2 Platforms: Windows & Android 11+) === */
 .download-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 22px;
+  gap: 24px;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .download-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
